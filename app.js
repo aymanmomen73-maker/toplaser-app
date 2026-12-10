@@ -12,11 +12,11 @@
   var SITE = 'https://toplaser-eg.com';
 
   var VIDEOS = [
-    { id: 'PBGsLqnoZfw', title: 'ماكينة البلازما لقطع المعادن', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/p011_1.webp' },
-    { id: 'Tix3sb4OZWI', title: 'ماكينة الفايبر حفر (المحمولة)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/p019_1.webp' },
-    { id: 'AyIWBTyriBY', title: 'ماكينة البلازما لقطع المعادن (المحمولة)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/p009_1.webp' },
-    { id: 'ZPuFY9jt4A0', title: 'ماكينة طابعة بنرات رول Eco', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/p022_1.webp' },
-    { id: 'T_EuwSQFvm4', title: 'ماكينة الفايبر حفر (يوفي)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/p017_1.webp' }
+    { id: 'PBGsLqnoZfw', title: 'ماكينة البلازما لقطع المعادن', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/011_1.webp' },
+    { id: 'Tix3sb4OZWI', title: 'ماكينة الفايبر حفر (المحمولة)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/019_1.webp' },
+    { id: 'AyIWBTyriBY', title: 'ماكينة البلازما لقطع المعادن (المحمولة)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/009_1.webp' },
+    { id: 'ZPuFY9jt4A0', title: 'ماكينة طابعة بنرات رول Eco', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/022_1.webp' },
+    { id: 'T_EuwSQFvm4', title: 'ماكينة الفايبر حفر (يوفي)', note: 'توب ليزر — فيديو الماكينة', poster: 'assets/img/m/017_1.webp' }
   ];
 
   var BRANCHES = [
