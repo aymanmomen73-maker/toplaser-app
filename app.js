@@ -399,7 +399,7 @@
   /* ---------- order sheet ---------- */
   function orderSheet(it) {
     var summary = specSummary(it);
-    var ch = 'wa', branch = WA[0].id;
+    var ch = 'wa', branch = WA[0].num;
 
     var html = '<div class="grab"></div>'
       + '<h2>طلب عرض سعر</h2>'
