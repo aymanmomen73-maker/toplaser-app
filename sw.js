@@ -1,5 +1,5 @@
 /* توب ليزر — service worker */
-var V = 'tl-v6';
+var V = 'tl-v7';
 var SHELL = [
   './',
   'index.html',
