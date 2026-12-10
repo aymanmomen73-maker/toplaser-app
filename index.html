@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>توب ليزر — ماكينات CNC والليزر</title>
+<meta name="description" content="تطبيق توب ليزر: ماكينات CNC والليزر، قطع الغيار، الصيانة، والتواصل — مصر والسعودية والإمارات.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="توب ليزر">
+<meta name="format-detection" content="telephone=no">
+<link rel="preload" href="assets/fonts/cairo-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/logo-lockup.webp" as="image">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div id="splash" class="splash" aria-hidden="true">
+  <div class="splash-glow"></div>
+  <img class="splash-logo" src="assets/logo-lockup.webp" alt="TOP LASER CNC MACHINES" width="560" height="182">
+  <div class="splash-bar"><i></i></div>
+</div>
+
+<header class="appbar" id="appbar">
+  <button class="ab-back" id="backBtn" aria-label="رجوع" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+  <a class="ab-brand" href="#/" aria-label="توب ليزر">
+    <img src="assets/logo-lockup.webp" alt="TOP LASER" width="130" height="42">
+  </a>
+  <div class="ab-actions">
+    <button class="ab-btn" id="installBtn" aria-label="تثبيت التطبيق" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+    </button>
+    <a class="ab-btn" href="https://wa.me/201000573491" target="_blank" rel="noopener" aria-label="واتساب">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.55 3.75 1.5 5.3L2 22l4.98-1.64a9.9 9.9 0 004.94 1.32h.01c5.44 0 9.84-4.4 9.84-9.84C21.77 6.4 17.48 2 12.04 2zm5.7 13.9c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.24-3.3-.7-2.78-1.13-4.52-3.98-4.66-4.17-.14-.2-1.1-1.5-1.1-2.86 0-1.36.7-2.03.96-2.3.25-.28.55-.35.74-.35.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.81 1.98.88 2.12.07.14.12.31.02.5-.1.2-.15.32-.3.49-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.32 1.44.28.14.44.12.6-.07.17-.2.7-.81.88-1.09.19-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.33.07.11.07.66-.17 1.34z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<nav class="tabbar" id="tabbar" aria-label="التنقل">
+  <a href="#/" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg><span>الرئيسية</span></a>
+  <a href="#/machines" data-tab="machines"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="2.5"/><path d="M7 7V5.5A1.5 1.5 0 018.5 4h7A1.5 1.5 0 0117 5.5V7M8 13h8"/></svg><span>الماكينات</span></a>
+  <a href="#/parts" data-tab="parts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l3 2.2 3.6-.3.9 3.5 2.5 2.6-2.5 2.6-.9 3.5-3.6-.3L12 21l-3-2.2-3.6.3-.9-3.5L2 13l2.5-2.6.9-3.5 3.6.3L12 3z"/><circle cx="12" cy="12" r="3"/></svg><span>قطع غيار</span></a>
+  <a href="#/videos" data-tab="videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none"/></svg><span>فيديوهات</span></a>
+  <a href="#/contact" data-tab="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 016.5 4h2L10 8l-2 1.5a11 11 0 006.5 6.5L16 14l4 1.5v2A2.5 2.5 0 0117.5 20C10 20 4 14 4 6.5z"/></svg><span>تواصل</span></a>
+</nav>
+
+<div id="sheet" class="sheet-wrap" hidden><div class="sheet-bg" data-close></div><div class="sheet" id="sheetBody"></div></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
