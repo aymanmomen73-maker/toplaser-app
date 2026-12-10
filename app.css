@@ -307,3 +307,7 @@ textarea{height:auto;min-height:88px;padding:12px 13px;resize:none;line-height:1
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+[hidden]{display:none!important}
+.card .go svg,.row .chev svg{width:14px;height:14px;flex:0 0 auto}
+.pill svg{flex:0 0 auto}
