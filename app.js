@@ -127,6 +127,7 @@
   }
 
   function route() {
+    closeSheet();
     var p = parseHash();
     var screen = p[0] || '';
     document.body.classList.remove('has-cta');
